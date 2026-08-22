@@ -1,0 +1,28 @@
+# Core data science
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+
+# REST API
+fastapi>=0.111
+uvicorn[standard]>=0.29
+
+# Gradient boosting models (new)
+xgboost>=2.0
+lightgbm>=4.0
+
+# Model serialisation
+joblib>=1.3
+
+# Visualisation (used in notebooks)
+matplotlib>=3.7
+seaborn>=0.12
+missingno>=0.5
+
+# Explainability
+shap>=0.44
+
+# UI
+streamlit>=1.30
+requests>=2.31
+

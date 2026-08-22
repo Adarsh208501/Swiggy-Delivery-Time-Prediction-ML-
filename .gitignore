@@ -1,0 +1,31 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs and editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Temporary prediction artifacts and SHAP logs
+models/shap_api_temp.png
+models/shap_global_importance.png
+models/shap_single_prediction.png
+
+# (Optional) Model binaries - uncomment if you do not want to commit the large model files
+# models/*.joblib
